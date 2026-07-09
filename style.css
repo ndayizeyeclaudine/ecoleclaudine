@@ -1,0 +1,38 @@
+section {
+    background-color: rgba(0, 128, 0, 0.772);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+
+     display: flex;
+    justify-content: center; 
+      
+    min-height: 100vh; 
+
+    
+}
+hr{
+    border: 3px  solid black;
+}
+form{
+    background-color: gray;
+    height: 50%;
+
+}
+input{
+    border-radius: 3px;
+    background-color: green;
+    padding: 3px;
+
+    display: block;         /* Permet à l'input de se comporter comme un bloc */
+    margin: 10px auto;      /* Le 'auto' centre l'input horizontalement */
+    width: 80%;             /* Il faut définir une largeur (width) pour que le centrage fonctionne */
+}
+
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    margin: 0; /* Supprime les marges par défaut du navigateur */
+    
+ 
+
+    
